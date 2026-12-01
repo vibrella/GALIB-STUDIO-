@@ -128,3 +128,7 @@ src/lib/            constants, validation, prompt, drone-text, providers/
 src/lib/supabase/   client, server, middleware
 supabase/migrations/001_init.sql
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE).

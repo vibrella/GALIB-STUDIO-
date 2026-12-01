@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #080b16;
+  color: #f7f8ff;
+  font-family: var(--font-body), "DM Sans", system-ui, sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display), "Space Grotesk", system-ui, sans-serif;
+}
+
+::selection {
+  background: #a78bfa;
+  color: #080b16;
+}
